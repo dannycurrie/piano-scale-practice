@@ -1,0 +1,80 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 1.5rem;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  background: white;
+  text-align: center;
+}
+
+.connected {
+  border-color: #86efac;
+  background: #f0fdf4;
+}
+
+.denied {
+  border-color: #fca5a5;
+  background: #fef2f2;
+}
+
+.iconNeutral {
+  font-size: 1.5rem;
+}
+
+.iconSuccess {
+  font-size: 1.2rem;
+  color: #16a34a;
+  font-weight: 700;
+}
+
+.iconError {
+  font-size: 1.5rem;
+}
+
+.message {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.hint {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.grantButton {
+  padding: 0.4rem 1.2rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.grantButton:hover {
+  background: #2563eb;
+}
+
+.deviceList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  width: 100%;
+}
+
+.device {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #065f46;
+  padding: 0.25rem 0.5rem;
+  background: #d1fae5;
+  border-radius: 4px;
+}
