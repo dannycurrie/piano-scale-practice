@@ -1,0 +1,73 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  background: white;
+}
+
+.progress {
+  font-size: 0.9rem;
+  color: #6c757d;
+  font-weight: 500;
+}
+
+.feedback {
+  min-height: 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.25rem 1rem;
+  border-radius: 4px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.feedbackCorrect {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.feedbackIncorrect {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.noteRow {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.noteCell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 6px;
+  border: 2px solid #dee2e6;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #6c757d;
+  background: #f8f9fa;
+  transition: all 0.15s ease;
+}
+
+.noteCurrent {
+  border-color: #3b82f6;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 1.2rem;
+  font-weight: 700;
+  transform: scale(1.1);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.notePlayed {
+  border-color: #d1fae5;
+  background: #ecfdf5;
+  color: #059669;
+}
